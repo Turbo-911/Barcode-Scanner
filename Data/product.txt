@@ -1,7 +1,7 @@
-1001 111001 MILK500 Fresh_Milk count 180.00 10.00 0.00 24 barcodes/barcode_111001.bmp 11 #
+1001 111001 MILK500 Fresh_Milk count 180.00 10.00 0.00 20 barcodes/barcode_111001.bmp 11 #
 1002 129876 BREAD Branded_Bread count 120.00 5.00 10.00 24 barcodes/barcode_129876.bmp 12 #
 1003 131000 EGGS12 Farm_Eggs_Dozen count 320.00 15.00 0.00 30 barcodes/barcode_131000.bmp 13 #
-1004 132000 RICE5KG Basmati_Rice weight 1450.00 50.00 100.00 12 barcodes/barcode_132000.bmp 13 #
+1004 091004 GALA2 CHILI count 1450.00 50.00 10.00 12 barcodes/barcode_091004.bmp 09 #
 1005 145555 SUGAR1KG White_Sugar weight 210.00 8.00 5.00 39 barcodes/barcode_145555.bmp 14 #
 1006 159999 TEA250 Lipton_Tea count 450.00 25.00 20.00 20 barcodes/barcode_159999.bmp 15 #
 1007 161122 OIL1L Cooking_Oil count 560.00 30.00 0.00 8 barcodes/barcode_161122.bmp 16 #
